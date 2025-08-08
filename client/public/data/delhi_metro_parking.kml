@@ -1,0 +1,1462 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="delhi_metro_parking" id="delhi_metro_parking">
+	<SimpleField name="FID" type="float"></SimpleField>
+	<SimpleField name="MSPARK_ID" type="string"></SimpleField>
+	<SimpleField name="MSPARK_NM" type="string"></SimpleField>
+	<SimpleField name="D_SOURCE" type="string"></SimpleField>
+</Schema>
+<Folder><name>delhi_metro_parking</name>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">0</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">KESHAV PURAM STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1622394460016,28.688065477,0 77.1614862690016,28.689653253,0 77.1616411080016,28.689702059,0 77.1623842220016,28.688109772,0 77.1622394460016,28.688065477,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">1</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">KANHAIYA NAGAR STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1641881670016,28.682669319,0 77.1645755430016,28.681854805,0 77.1641528720016,28.681539727,0 77.1636300030016,28.68235446,0 77.1641881670016,28.682669319,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">2</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">KANHAIYA NAGAR STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1651425860016,28.682027819,0 77.1645279910016,28.6833229900001,0 77.1646955630016,28.683408327,0 77.1652914600016,28.682075756,0 77.1651425860016,28.682027819,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">3</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">INDERLOK STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1691989740016,28.674036328,0 77.1702193840016,28.673300348,0 77.1711045430016,28.67284061,0 77.1713303850016,28.672995599,0 77.1722020120016,28.672531982,0 77.1721237140016,28.672441109,0 77.1715725360016,28.672595548,0 77.1713895270016,28.672624051,0 77.1710995500016,28.672691453,0 77.1706989180016,28.672772237,0 77.1701998910016,28.672875914,0 77.1696642730016,28.67307291,0 77.1697766880016,28.6731847,0 77.1691989740016,28.674036328,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">4</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">SHASTRI NAGAR STATION</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1819746670017,28.669339823,0 77.1816322960017,28.669416249,0 77.1817348630017,28.669731617,0 77.1821899690017,28.669777074,0 77.1819746670017,28.669339823,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">5</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">SHASTRI NAGAR STATION</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1822680000017,28.670231363,0 77.1815222590017,28.670271166,0 77.1815399890017,28.670527475,0 77.1817077610016,28.670529597,0 77.1817224750017,28.670604314,0 77.1822001860017,28.670627478,0 77.1822879210017,28.670617423,0 77.1822680000017,28.670231363,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">6</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">PRATAP NAGAR STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1975485830018,28.666740402,0 77.1976188960017,28.666845295,0 77.1987207160018,28.666505044,0 77.1986521620017,28.666387259,0 77.1975485830018,28.666740402,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">7</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">PRATAP NAGAR STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1990566870018,28.666966172,0 77.1984205750018,28.666978091,0 77.1985635780018,28.667425708,0 77.1991135150018,28.667282461,0 77.1990566870018,28.666966172,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">8</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">PULBANGASH STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.2083529740018,28.66680175,0 77.2088084080018,28.666747997,0 77.2085734570018,28.666088447,0 77.2058602830018,28.666095825,0 77.2058806440018,28.666275695,0 77.2064421050018,28.666371653,0 77.2064483950018,28.666279145,0 77.2078089730018,28.666347109,0 77.2083206880018,28.666486373,0 77.2083529740018,28.66680175,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">9</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">TIS HAZARI STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.2155680070018,28.667675487,0 77.2177370190019,28.667285416,0 77.2176986290018,28.667122206,0 77.2165773580018,28.667358271,0 77.2162441590018,28.667353304,0 77.2158160540019,28.667395227,0 77.2157375340019,28.6671934,0 77.2154365000019,28.667278665,0 77.2155680070018,28.667675487,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">10</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">SHAHSTRI PARK STATION</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.2515886400021,28.667184343,0 77.251287264002,28.667267043,0 77.2512008320021,28.667478424,0 77.2510938340021,28.667655853,0 77.2512344510021,28.667743081,0 77.2513340210021,28.667583327,0 77.2514271580021,28.667359922,0 77.2515886400021,28.667184343,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">11</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">SHAHSTRI PARK STATION</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.2536800600021,28.667244422,0 77.2529963820021,28.667214691,0 77.2528222120021,28.667540359,0 77.2536800600021,28.667244422,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">12</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">SEELAMPUR STATION</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.2638605380022,28.669543355,0 77.2644258150021,28.669942443,0 77.2647182890021,28.670141747,0 77.2650338460022,28.670288938,0 77.2653867660022,28.670421168,0 77.2654763910022,28.669910019,0 77.2638605380022,28.669543355,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">13</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">WELCOME STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.2790684910022,28.672186969,0 77.2782036470022,28.672137942,0 77.2779365880022,28.672244258,0 77.2778827730022,28.672405787,0 77.2779676220022,28.672459826,0 77.2782104740022,28.672546903,0 77.2785415300022,28.672597826,0 77.2787826690023,28.672611636,0 77.2789839900022,28.672605373,0 77.2790684910022,28.672186969,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">14</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">SHAHDARA STATION</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.2885300930023,28.673787172,0 77.2884193890023,28.674573851,0 77.2887485470023,28.674646373,0 77.2888608880023,28.673843241,0 77.2885300930023,28.673787172,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">15</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">SHAHDARA STATION</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.2889383840023,28.673859345,0 77.2888334270023,28.674684047,0 77.2891418200023,28.674748452,0 77.2893942170023,28.673929188,0 77.2891385150023,28.673849816,0 77.2889383840023,28.673859345,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">16</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">DILSHAD GARDEN STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.3219247270026,28.67566113,0 77.3218540300025,28.675658862,0 77.3218557650026,28.675804325,0 77.3222046540026,28.675828347,0 77.3223917200025,28.675844493,0 77.3224550870025,28.675855953,0 77.3224437990025,28.675750863,0 77.3223113680025,28.67571851,0 77.3220707890026,28.675697702,0 77.3219230110026,28.675726891,0 77.3219247270026,28.67566113,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">17</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">DILSHAD GARDEN STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.3205032800026,28.6759223,0 77.3192719450026,28.676010941,0 77.3193267740025,28.676111375,0 77.3203515410025,28.676057935,0 77.3203638530025,28.676085997,0 77.3204887040026,28.676111898,0 77.3205413150026,28.676107688,0 77.3205032800026,28.6759223,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">18</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">DILSHAD GARDEN STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.3210451210025,28.676084461,0 77.3213303800025,28.676109557,0 77.3212565490025,28.675808325,0 77.3210813470026,28.675818384,0 77.3210451210025,28.676084461,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">19</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">DWARKA SEC-9 STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.0649573990011,28.574032008,0 77.0653286770012,28.5733890700001,0 77.0647648630011,28.572947245,0 77.0643033550011,28.573351676,0 77.0649573990011,28.574032008,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">20</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">DWARKA SEC-11 STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.0487437320011,28.586759752,0 77.0485613510011,28.586885588,0 77.0487467150011,28.5871051010001,0 77.0489296650011,28.586975436,0 77.0487437320011,28.586759752,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">21</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">DWARKA SEC-11 STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.0485369930011,28.586915322,0 77.0480475510011,28.587237741,0 77.0482371030011,28.587452047,0 77.0487240260011,28.5871223870001,0 77.0485369930011,28.586915322,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">22</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">DWARKA SEC-21 STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.0579541050011,28.552925502,0 77.0584443040011,28.553522319,0 77.0586883640011,28.553357322,0 77.0582494290011,28.552824402,0 77.0581058890011,28.552763922,0 77.0579541050011,28.552925502,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">23</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">DWARKA SEC-21 STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.0567959790011,28.551567877,0 77.0573634070011,28.552236426,0 77.0576070500011,28.552175766,0 77.0575619970011,28.551956105,0 77.0571837690011,28.551501008,0 77.0571022400011,28.551490287,0 77.0569983800011,28.55144823,0 77.0567959790011,28.551567877,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">24</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">DWARKA SEC-21 STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.0564942860011,28.551163145,0 77.0567943010011,28.55152218,0 77.0569985240011,28.55138995,0 77.0569024400011,28.55127436,0 77.0570995070011,28.551137858,0 77.0570494200011,28.551080803,0 77.0572414920011,28.55094925,0 77.0571052890011,28.550777334,0 77.0564942860011,28.551163145,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">25</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">SHAHEED NAGAR STATION</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.3331185520026,28.675780695,0 77.3331227450027,28.676006005,0 77.3332081250026,28.676009757,0 77.3332142660027,28.675952846,0 77.3334802980026,28.675962404,0 77.3334983260026,28.675815873,0 77.3334088720027,28.675820298,0 77.3333985850026,28.675783604,0 77.3331185520026,28.675780695,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">26</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">HINDON RIVER STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.4064861920032,28.673719404,0 77.4070128010033,28.673567859,0 77.4069573250033,28.673450511,0 77.4070885340033,28.6734146239999,0 77.4069701140033,28.673171514,0 77.4063365840032,28.6733695279999,0 77.4064861920032,28.673719404,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">27</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">NEW BUS ADDA STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.4157735330033,28.669417182,0 77.4159076700034,28.669819431,0 77.4161261190034,28.6697432049999,0 77.4159319770034,28.66937276,0 77.4157735330033,28.669417182,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">28</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">PASCHIM VIHAR EAST STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1118141780013,28.677777181,0 77.1127448050013,28.677648042,0 77.1127185580013,28.677549629,0 77.1122545040014,28.677606668,0 77.1122435750013,28.677571918,0 77.1118220600013,28.677619983,0 77.1118141780013,28.677777181,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">29</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">PEERAGARHI STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.0927893970013,28.679396397,0 77.0932273170013,28.679365034,0 77.0931830230013,28.679129138,0 77.0929977610013,28.678885081,0 77.0929396880013,28.678839169,0 77.0929661730012,28.679050949,0 77.0927710940013,28.679087509,0 77.0927893970013,28.679396397,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">30</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">UDYOG NAGAR STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.0806970210012,28.681484088,0 77.0801882130012,28.681526931,0 77.0801728300012,28.68144923,0 77.0798920720012,28.681467518,0 77.0799703360012,28.682025573,0 77.0803891850012,28.682010992,0 77.0803710510012,28.681851307,0 77.0806443480012,28.681825309,0 77.0806274760012,28.681686216,0 77.0807289380012,28.681675907,0 77.0806970210012,28.681484088,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">31</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">NANGLOI STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.0657249070012,28.683587628,0 77.0657032440012,28.682775902,0 77.0644811080011,28.682780108,0 77.0644697350011,28.6835980590001,0 77.0657249070012,28.683587628,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">32</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">MUNDKA STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.029870674001,28.682629378,0 77.029461717001,28.682647986,0 77.029385923001,28.683558009,0 77.0308250780011,28.683582843,0 77.030787986001,28.682783555,0 77.029957159001,28.682775312,0 77.029955352001,28.682831295,0 77.029885607001,28.682839371,0 77.029870674001,28.682629378,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">33</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">PUNJABI BAGH STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1457398100015,28.673509827,0 77.1464900800015,28.6734136900001,0 77.1464498080015,28.673182706,0 77.1464888220015,28.673177228,0 77.1464761180015,28.673128676,0 77.1456949900015,28.673291545,0 77.1457398100015,28.673509827,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">34</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">MADIPUR STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1191537510014,28.676203382,0 77.1191374710014,28.676133146,0 77.1198378540014,28.676035375,0 77.1198460830014,28.676072713,0 77.1199898160014,28.676050066,0 77.1199139480014,28.675644377,0 77.1187270540013,28.67580544,0 77.1187895570014,28.676155692,0 77.1190219510014,28.676109112,0 77.1190448180014,28.67622867,0 77.1191537510014,28.676203382,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">35</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">TIKRI KALAN STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>76.9768285640009,28.686516603,0 76.9774036940008,28.6865027470001,0 76.9775853100009,28.6861722620001,0 76.9767052320009,28.685882802,0 76.9767227850009,28.686526168,0 76.9768285640009,28.686516603,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">36</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">TIKRI BORDER STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>76.9636301410008,28.688726461,0 76.9645341160008,28.688607531,0 76.9644990340009,28.6883566590001,0 76.9636904450008,28.688425513,0 76.9636695160008,28.688336841,0 76.9635548850008,28.688352506,0 76.9636301410008,28.688726461,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">37</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">PANDIT SHREE RAM SHARMA STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>76.9506915190008,28.689576061,0 76.9506766840008,28.6900081200001,0 76.9511049860008,28.6900092660001,0 76.9512115700008,28.6900494650001,0 76.9512616690008,28.690021551,0 76.9512464290008,28.689546572,0 76.9506915190008,28.689576061,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">38</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">BRIG. HOSHIAR SINGH STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>76.9186906660007,28.697993269,0 76.9189617390007,28.698371449,0 76.9195564710007,28.6980196800001,0 76.9193679480007,28.697785958,0 76.9189149520007,28.6980469640001,0 76.9188671380007,28.698033416,0 76.9187856840007,28.698007912,0 76.9186906660007,28.697993269,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">39</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">MAYUR VIHAR PH-I STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.2891264300023,28.605132031,0 77.2889455950023,28.605068045,0 77.2884599350023,28.606043869,0 77.2886011480023,28.60609138,0 77.2891264300023,28.605132031,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">40</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">MAYUR VIHAR EXTENSION STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.2940375480023,28.595172025,0 77.2934273280023,28.59637271,0 77.2935029890023,28.596419238,0 77.2941885550023,28.595225714,0 77.2940375480023,28.595172025,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">41</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">SUPREME COURT STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.241413205002,28.624044353,0 77.241686221002,28.623814004,0 77.241518674002,28.623636386,0 77.241111930002,28.623914477,0 77.241110988002,28.623956012,0 77.241275753002,28.624099216,0 77.241356223002,28.624069537,0 77.241413205002,28.624044353,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">42</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">INDRAPRASTHA STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.250425798002,28.620176189,0 77.249214130002,28.620390609,0 77.249179001002,28.620436813,0 77.249213042002,28.620524499,0 77.249370359002,28.620494354,0 77.2493889690021,28.62053646,0 77.250475683002,28.620333912,0 77.250425798002,28.620176189,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">43</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">YAMUNA BANK STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.2691200310022,28.62308385,0 77.2689708680022,28.623372131,0 77.2699079280022,28.623722671,0 77.2699809100022,28.623608014,0 77.2694014220021,28.623243215,0 77.2692244960022,28.623124828,0 77.2691200310022,28.62308385,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">44</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">AKSHARDHAM STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.2783538230022,28.618028184,0 77.2785993940023,28.61817626,0 77.2795531530022,28.616889648,0 77.2793156760023,28.616783862,0 77.2783538230022,28.618028184,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">45</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">RAJENDRA PLACE STATION</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1774326050016,28.642871207,0 77.1780365800017,28.642870625,0 77.1781190420016,28.642866018,0 77.1779833730017,28.642820825,0 77.1779838180016,28.642777176,0 77.1776302420017,28.642728897,0 77.1776242480016,28.642596079,0 77.1774172750016,28.6425761,0 77.1774326050016,28.642871207,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">46</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">PATEL NAGAR STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1695259270016,28.64454188,0 77.1693732740016,28.644338475,0 77.1688305180016,28.644660063,0 77.1689324640016,28.644799766,0 77.1691839130016,28.644638111,0 77.1692402740016,28.644716303,0 77.1695259270016,28.64454188,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">47</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">SHADIPUR STATION</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1583356700015,28.650851088,0 77.1574487910015,28.651384381,0 77.1576816490015,28.651690766,0 77.1578736940015,28.651544809,0 77.1577706270015,28.651385701,0 77.1581674070016,28.651144035,0 77.1582814050016,28.65129544,0 77.1586078090015,28.651217767,0 77.1587608420016,28.651137091,0 77.1581597810015,28.650412034,0 77.1580399530016,28.650483012,0 77.1583356700015,28.650851088,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">48</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">RAMESH NAGAR STATION</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1317765490014,28.653619186,0 77.1318712860014,28.653244919,0 77.1311758170014,28.653073949,0 77.1311376100014,28.653160643,0 77.1312472420014,28.653227409,0 77.1310409320014,28.653466486,0 77.1311106590014,28.653488809,0 77.1311598990014,28.653500182,0 77.1317765490014,28.653619186,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">49</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">RAJOURI GARDEN STATION</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1221480370014,28.649130551,0 77.1218812530014,28.649551972,0 77.1224587610014,28.649765016,0 77.1225108390014,28.649667213,0 77.1225857710014,28.649698608,0 77.1226251490014,28.649610442,0 77.1220991890014,28.649392439,0 77.1222419560014,28.649162578,0 77.1221480370014,28.649130551,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">50</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">TAGORE GARDEN STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1121537160014,28.643853587,0 77.1125109490013,28.644038393,0 77.1126031030014,28.643983093,0 77.1122327760013,28.643756255,0 77.1121537160014,28.643853587,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">51</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">TAGORE GARDEN STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1134145390014,28.643781081,0 77.1138487660013,28.644054171,0 77.1138916090014,28.64381473,0 77.1135726940014,28.643648157,0 77.1134145390014,28.643781081,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">52</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">SUBHASH NAGAR STATION</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1053471190013,28.640062583,0 77.1048460150013,28.639877684,0 77.1047506730013,28.640055628,0 77.1048053720013,28.640076584,0 77.1048683350013,28.639937913,0 77.1053074580013,28.640096644,0 77.1052500800013,28.640220146,0 77.1052862100013,28.640231612,0 77.1053471190013,28.640062583,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">53</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">SUBHASH NAGAR STATION</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1042824640013,28.641071712,0 77.1044441860013,28.641132644,0 77.1046432060013,28.640753205,0 77.1051619110013,28.640930152,0 77.1052690920013,28.64074769,0 77.1051519040013,28.640704609,0 77.1049770770013,28.640642087,0 77.1049101260013,28.640785272,0 77.1045113060013,28.640648637,0 77.1042824640013,28.641071712,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">54</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">UTTAM NAGAR EAST STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.0657835590012,28.624737649,0 77.0657261840012,28.6248400200001,0 77.0663959540011,28.625105559,0 77.0664411750012,28.624989191,0 77.0657835590012,28.624737649,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">55</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">UTTAM NAGAR EAST STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.0646257270012,28.624251245,0 77.0646861820012,28.624274776,0 77.0647318830011,28.6241838920001,0 77.0651705540012,28.624346922,0 77.0652121170011,28.624252062,0 77.0649906720012,28.624160624,0 77.0648758220011,28.624095471,0 77.0647710290011,28.624098255,0 77.0646722200011,28.624168437,0 77.0646257270012,28.624251245,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">56</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">UTTAM NAGAR WEST STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.0554299970011,28.621532787,0 77.0555108210011,28.621563015,0 77.0555898180011,28.6213067940001,0 77.0560673770011,28.621410677,0 77.0560164690011,28.62166445,0 77.0561120390011,28.621687925,0 77.0562381720011,28.621289986,0 77.0562251140011,28.621185702,0 77.0554588230011,28.621202673,0 77.0554299970011,28.621532787,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">57</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">NAWADA STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.0446484480011,28.620324162,0 77.0445469230011,28.62031492,0 77.0445716400011,28.620395213,0 77.0446520630011,28.620464918,0 77.0447174980011,28.620550819,0 77.0447137390011,28.62079119,0 77.0448436090011,28.620790468,0 77.0448683220011,28.620553669,0 77.0447475580011,28.620533376,0 77.0446484480011,28.620324162,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">58</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">UTTAM NAGAR EAST STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.0661124500012,28.625674975,0 77.0659341850012,28.625608245,0 77.0658360320012,28.625710525,0 77.0657721990011,28.625815,0 77.0655453320012,28.626433314,0 77.0658382770012,28.626544951,0 77.0663490400011,28.62555427,0 77.0662062430012,28.625505185,0 77.0661124500012,28.625674975,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">59</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">MAJLIS PARK STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1822254570017,28.72362035,0 77.1821943120017,28.723080557,0 77.1817601320017,28.723097646,0 77.1818208000017,28.723716229,0 77.1821147440017,28.723702167,0 77.1821038240017,28.723623185,0 77.1822254570017,28.72362035,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">60</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">MAYAPURI STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1299587910014,28.636487041,0 77.1295716420014,28.636041541,0 77.1291123800014,28.636529127,0 77.1291917210014,28.63657974,0 77.1292902500014,28.636627316,0 77.1293655730014,28.636665611,0 77.1297585020014,28.63674535,0 77.1299587910014,28.636487041,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">61</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">JANAKPURI EAST STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.0879435620013,28.633448661,0 77.0881438940012,28.633096237,0 77.0878030660012,28.632947705,0 77.0879538540012,28.632657009,0 77.0877748750012,28.632548274,0 77.0874534890012,28.632704756,0 77.0877049690013,28.633091563,0 77.0875127810012,28.633263919,0 77.0879435620013,28.633448661,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">62</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">JANAKPURI WEST STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.0754328500012,28.628369006,0 77.0766105140012,28.628845287,0 77.0766440500012,28.628772126,0 77.0761686630012,28.628142184,0 77.0760480080012,28.628131663,0 77.0760001780012,28.628178119,0 77.0755562950012,28.628167241,0 77.0754328500012,28.628369006,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">63</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">TILAK NAGAR STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.0958221370013,28.636194555,0 77.0956767500013,28.636138257,0 77.0956576170013,28.636178127,0 77.0958038300013,28.63623142,0 77.0958221370013,28.636194555,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">64</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">QUTUB MINAR STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1866810170017,28.513400372,0 77.1864387400017,28.513724942,0 77.1866373800017,28.5139781,0 77.1868733070017,28.51363359,0 77.1867672690017,28.513530363,0 77.1867902120017,28.513467974,0 77.1866810170017,28.513400372,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">65</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">CHHATTARPUR STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1741593090016,28.505987742,0 77.1743316170016,28.505856045,0 77.1742947410016,28.505774047,0 77.1741029760016,28.505534009,0 77.1739844110016,28.505379405,0 77.1739472800016,28.505338727,0 77.1738445660016,28.505283409,0 77.1737593530016,28.505272641,0 77.1736249010016,28.505285405,0 77.1741593090016,28.505987742,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">66</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">SULTANPUR STATION</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1609885620015,28.498667339,0 77.1609860760015,28.498665305,0 77.1609916710015,28.498573165,0 77.1609144690015,28.498575588,0 77.1609106940016,28.498465214,0 77.1608492860015,28.498464103,0 77.1608497620016,28.498672611,0 77.1609885620015,28.498667339,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">67</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">GHITORNI STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1490852420015,28.493432406,0 77.1492793560015,28.493049893,0 77.1492525130015,28.493038249,0 77.1492046180015,28.493132981,0 77.1490024220015,28.493044856,0 77.1490746910015,28.492922541,0 77.1489009330015,28.49283509,0 77.1490835840015,28.492520514,0 77.1487610540015,28.492370219,0 77.1485254910015,28.492897638,0 77.1486748690015,28.492966172,0 77.1486326030015,28.49303499,0 77.1488474580015,28.49314193,0 77.1487497450015,28.493301086,0 77.1490852420015,28.493432406,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">68</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">ARJANGARH STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1253994610014,28.480167813,0 77.1255170030014,28.480255478,0 77.1255666250014,28.480207735,0 77.1257988930014,28.480391991,0 77.1258860910014,28.480299193,0 77.1257821520014,28.480213884,0 77.1258704220014,28.480124774,0 77.1258254300014,28.480084744,0 77.1257181280014,28.480006804,0 77.1255714780014,28.48001435,0 77.1253858690014,28.480074904,0 77.1254480340014,28.480123147,0 77.1253994610014,28.480167813,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">69</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">GURU DRONACHARYA STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1017213250013,28.481587811,0 77.1018428700013,28.481596267,0 77.1017694900013,28.481306433,0 77.1006926670013,28.481239064,0 77.1008276910013,28.481586773,0 77.1017321070013,28.481668925,0 77.1017213250013,28.481587811,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">70</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">SIKANDERPUR STATION</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.0929143590013,28.48163328,0 77.0926504730012,28.481573871,0 77.0925013690012,28.48200541,0 77.0930183600012,28.48214999,0 77.0931761260013,28.481691744,0 77.0930324670013,28.481653357,0 77.0930193300013,28.4817092210001,0 77.0928973370013,28.481680586,0 77.0929143590013,28.48163328,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">71</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">MG ROAD STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.0789548530012,28.478836922,0 77.0783988640012,28.478742786,0 77.0783403870012,28.47896219,0 77.0790773040012,28.479093962,0 77.0791004690012,28.478961253,0 77.0789381020012,28.478932233,0 77.0789548530012,28.478836922,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">72</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">IFFCO CHOWK STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.0722404950012,28.471455441,0 77.0722660750012,28.471292696,0 77.0719668980012,28.471259822,0 77.0719828570012,28.471077306,0 77.0716727040012,28.47103075,0 77.0715733200012,28.471961809,0 77.0721935150012,28.471997122,0 77.0721998260012,28.471927417,0 77.0721369390012,28.471920807,0 77.0721427170012,28.471860012,0 77.0721072650012,28.471854585,0 77.0721549010012,28.471446092,0 77.0722404950012,28.471455441,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">73</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">PATEL CHOWK STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.2137308530018,28.622472458,0 77.2139596090019,28.622346468,0 77.2135871860018,28.621812068,0 77.2133452030019,28.621955634,0 77.2137308530018,28.622472458,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">74</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">PATEL CHOWK STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.2142601610019,28.62283699,0 77.2146307260018,28.623304363,0 77.2146755700018,28.623176741,0 77.2147380430018,28.623149013,0 77.2148130160018,28.623049684,0 77.2148490990018,28.623024939,0 77.2148570280018,28.622971361,0 77.2148843190019,28.622946965,0 77.2149436250018,28.622907925,0 77.2146654880018,28.622499162,0 77.2146014540018,28.622517395,0 77.2144945500018,28.622572834,0 77.2143807510019,28.622685038,0 77.2143281730018,28.622738971,0 77.2143629380019,28.62278317,0 77.2142601610019,28.62283699,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">75</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">PATEL CHOWK STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.2147912680018,28.623779178,0 77.2150095300018,28.624183562,0 77.2149931180018,28.624254632,0 77.2147726620018,28.624359921,0 77.2149067550019,28.624804077,0 77.2151693630018,28.624737208,0 77.2151980880019,28.624431438,0 77.2153377020019,28.624407397,0 77.2153658500019,28.624015584,0 77.2158851680018,28.623979579,0 77.2158913710018,28.623868129,0 77.2155305480019,28.623848341,0 77.2150137670019,28.623908196,0 77.2148431560018,28.623750684,0 77.2147912680018,28.623779178,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">76</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">HUDA CITY CENTER STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.0734845290012,28.459694655,0 77.0731314000012,28.459947753,0 77.0735196260012,28.4604460780001,0 77.0736873840011,28.460406942,0 77.0736742290012,28.460270138,0 77.0736730500012,28.459995848,0 77.0736912390012,28.459894229,0 77.0736180190012,28.459804465,0 77.0735937110012,28.459815242,0 77.0734845290012,28.459694655,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">77</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">ROHINI SEC-18 STATION</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1395566590015,28.738662495,0 77.1388744060015,28.739129048,0 77.1391278280015,28.739441101,0 77.1398242370015,28.738967456,0 77.1395566590015,28.738662495,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">78</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">HAIDERPUR BADLI STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1488378700015,28.729316616,0 77.1491230190015,28.729520813,0 77.1490739480015,28.729574825,0 77.1489101780015,28.729457739,0 77.1488883590015,28.729476861,0 77.1491660020015,28.729696567,0 77.1493044300015,28.729785236,0 77.1495661130015,28.729941743,0 77.1495873510015,28.729925983,0 77.1494634820015,28.729853931,0 77.1495518570015,28.729761405,0 77.1493959340015,28.729658476,0 77.1494399790015,28.729609848,0 77.1488975200015,28.729256145,0 77.1488378700015,28.729316616,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">79</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">HAIDERPUR BADLI STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1483514700015,28.72924036,0 77.1482910190015,28.729212144,0 77.1482391650015,28.729213615,0 77.1477407270015,28.729198043,0 77.1477400100015,28.729196587,0 77.1481361210015,28.72944564,0 77.1481689450015,28.729423286,0 77.1482373690015,28.729348766,0 77.1483514700015,28.72924036,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">80</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">HAIDERPUR BADLI STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1498788040015,28.730577476,0 77.1499516320015,28.730627358,0 77.1499948410015,28.730569251,0 77.1500204050015,28.730550909,0 77.1500889680015,28.730599929,0 77.1500497220015,28.73065638,0 77.1502724060015,28.730804899,0 77.1504043600015,28.73085277,0 77.1504633230015,28.730848517,0 77.1505415860015,28.730758235,0 77.1500610430015,28.730401044,0 77.1498788040015,28.730577476,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">81</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">JAHANGIRPURI STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1625388260016,28.726935314,0 77.1637373050016,28.725363553,0 77.1635792200016,28.725276622,0 77.1635363460016,28.725327795,0 77.1636391420016,28.725384475,0 77.1635600870016,28.72549909,0 77.1634524490016,28.725437757,0 77.1624093930016,28.726878853,0 77.1625388260016,28.726935314,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">82</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">AZAPUR STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1822192710017,28.706628732,0 77.1820908390017,28.706373068,0 77.1817272180017,28.706488305,0 77.1816173820017,28.706331133,0 77.1814161490016,28.706435851,0 77.1815427420017,28.706705335,0 77.1818943150017,28.706607392,0 77.1819289510017,28.706712991,0 77.1822192710017,28.706628732,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">83</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">GURU TEG BAHADUR NAGAR STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.2042238280018,28.69978261,0 77.2044885450018,28.699741172,0 77.2043907810018,28.699211807,0 77.2043175710018,28.699223905,0 77.2043522990018,28.699411483,0 77.2042770990018,28.699426245,0 77.2042443840018,28.699236164,0 77.2040105860018,28.699276655,0 77.2038468300018,28.69936129,0 77.2040797420018,28.699751391,0 77.2042134310018,28.699738386,0 77.2042238280018,28.69978261,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">84</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">VISHWAVIDYALAYA STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.2127658950019,28.694853035,0 77.2130346260019,28.69530906,0 77.2133381660019,28.695226117,0 77.2131174740018,28.69472757,0 77.2128691280019,28.694803985,0 77.2128932140019,28.694852379,0 77.2128054770019,28.694885804,0 77.2127658950019,28.694853035,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">85</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">HAUZ KHAS STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.2069585580018,28.544825662,0 77.2067753010018,28.544837867,0 77.2067368350018,28.545568648,0 77.2069219570018,28.545565211,0 77.2069585580018,28.544825662,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">86</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">MALVIYA NAGAR STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.2047131890018,28.528283461,0 77.2046937530018,28.528407122,0 77.2049296200018,28.52840703,0 77.2050840000018,28.528552579,0 77.2051851730018,28.528487053,0 77.2051984140018,28.528217126,0 77.2051242360018,28.528210202,0 77.2051253560018,28.528155485,0 77.2050092830018,28.528170079,0 77.2048376970018,28.528189195,0 77.2048525340018,28.528258776,0 77.2047131890018,28.528283461,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">87</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">SAKET STATION</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.2012734280017,28.520565338,0 77.2012430540017,28.520596579,0 77.2011923820018,28.520565739,0 77.2012044470018,28.520554602,0 77.2010245980018,28.520447439,0 77.2009627210018,28.520517344,0 77.2008426470018,28.520450568,0 77.2010079210017,28.520241217,0 77.2011098370018,28.520311827,0 77.2012274250018,28.520156564,0 77.2011686330018,28.520112015,0 77.2009923440017,28.520210671,0 77.2008326400017,28.520053297,0 77.2003910470017,28.520318173,0 77.2008600540017,28.520637142,0 77.2008932350018,28.520621799,0 77.2009133130018,28.520642598,0 77.2008946860018,28.520659901,0 77.2009781100018,28.52071986,0 77.2010410790018,28.520745567,0 77.2011328510018,28.520752039,0 77.2012587740018,28.520734054,0 77.2013233970018,28.520677813,0 77.2012734280017,28.520565338,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">88</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">MOTI NAGAR STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1427844690015,28.657683619,0 77.1429538280015,28.657601416,0 77.1431331120015,28.657697551,0 77.1431511410015,28.657678391,0 77.1432509190015,28.657734767,0 77.1431807460015,28.657855167,0 77.1436333300015,28.657528233,0 77.1435864610015,28.657485976,0 77.1435810070015,28.657492785,0 77.1435398390015,28.657452674,0 77.1435449000015,28.657446196,0 77.1435015060015,28.657407296,0 77.1435079960015,28.65739719,0 77.1433503340015,28.657250008,0 77.1427844690015,28.657683619,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">89</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">KIRTI NAGAR STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1515287460015,28.655319156,0 77.1514182170015,28.655211298,0 77.1511943780015,28.655351497,0 77.1512113180015,28.655367845,0 77.1511709230015,28.655392496,0 77.1511603410015,28.655376351,0 77.1511123350015,28.655407934,0 77.1512183230015,28.655548312,0 77.1511521920015,28.655588879,0 77.1511776810015,28.655618809,0 77.1515031060015,28.655425229,0 77.1515312070015,28.655399984,0 77.1515417540015,28.655373546,0 77.1515420000015,28.655346931,0 77.1515287460015,28.655319156,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">90</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">KIRTI NAGAR STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1515196030015,28.655157619,0 77.1518496640015,28.655629028,0 77.1520380890015,28.65551054,0 77.1516753330015,28.655046799,0 77.1515196030015,28.655157619,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">91</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">VISHWAVIDYALAYA STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.2153577700019,28.695165517,0 77.2153514800018,28.695219624,0 77.2153176520019,28.695324813,0 77.2152553820019,28.695440682,0 77.2151891520018,28.695525729,0 77.2151069550019,28.695590978,0 77.2150492460018,28.69561996,0 77.2151196610019,28.695752159,0 77.2155156040019,28.695612356,0 77.2155888450019,28.695780018,0 77.2160232990019,28.695606951,0 77.2157708150018,28.695083577,0 77.2156415730019,28.69507021,0 77.2153577700019,28.695165517,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">92</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">JAMIA MILIA ISLAMIA STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.2868956360023,28.562834498,0 77.2871921540023,28.562812912,0 77.2873566620023,28.562783159,0 77.2872546960023,28.562426096,0 77.2871214140023,28.562435038,0 77.2869868260023,28.562554418,0 77.2868323030023,28.562563029,0 77.2868956360023,28.562834498,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">93</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">JASOLA VIHAR SHAHEEN BAGH STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.2971039290024,28.545217804,0 77.2975609340023,28.545366479,0 77.2978966780023,28.544692515,0 77.2974846250023,28.544552467,0 77.2971039290024,28.545217804,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">94</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">OKHLA BIRD SANCTUARY STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.3215693770025,28.552181706,0 77.3216001340025,28.55209131,0 77.3216098820026,28.552030269,0 77.3216419250025,28.552003623,0 77.3216835950026,28.551982824,0 77.3215918920026,28.551789177,0 77.3216372940026,28.551759214,0 77.3215789260025,28.55164226,0 77.3215062880026,28.551690548,0 77.3214547410026,28.551740954,0 77.3213998140025,28.551804794,0 77.3213449010025,28.551870447,0 77.3212782710025,28.551931638,0 77.3212148580025,28.552009749,0 77.3211217590025,28.552100375,0 77.3210847350025,28.552172434,0 77.3211943000025,28.55221775,0 77.3212683420025,28.552231052,0 77.3213851040025,28.552223196,0 77.3215226130026,28.552200878,0 77.3215693770025,28.552181706,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">95</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">OKHLA BIRD SANCTUARY STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.3230535040025,28.554166144,0 77.3226856880025,28.553729619,0 77.3224288590025,28.553426536,0 77.3224056280026,28.553376165,0 77.3223890870025,28.553313548,0 77.3223238670026,28.553341936,0 77.3221820760025,28.553486938,0 77.3221277830025,28.553549496,0 77.3221143220025,28.553631538,0 77.3220591430025,28.553676293,0 77.3220479420025,28.553713087,0 77.3221321410025,28.553783058,0 77.3220847550025,28.553831182,0 77.3222310000025,28.553953526,0 77.3223467310025,28.554042066,0 77.3224972190026,28.554122194,0 77.3226254610025,28.554177467,0 77.3227874050025,28.554222087,0 77.3229354730025,28.554221832,0 77.3230535040025,28.554166144,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">96</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">HARKESH NAGAR OKHLA STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.2760282160022,28.542643738,0 77.2759783750022,28.54273252,0 77.2763349550022,28.542965266,0 77.2763738370022,28.54287054,0 77.2764048800022,28.542817619,0 77.2765226770022,28.542722087,0 77.2765564940022,28.542688728,0 77.2767021080022,28.542648531,0 77.2768279900022,28.542491778,0 77.2762016910022,28.542173076,0 77.2759254670022,28.54257183,0 77.2760282160022,28.542643738,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">97</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">JASOLA  APOLLO STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.2838073260022,28.538749408,0 77.2836203100023,28.539014331,0 77.2841159670023,28.53882834,0 77.2837711620023,28.53864148,0 77.2837213440023,28.538713088,0 77.2838073260022,28.538749408,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">98</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">SARITA VIHAR STATION</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.2870384500023,28.528783572,0 77.2876458510023,28.529001371,0 77.2877998870023,28.528563319,0 77.2872487200023,28.528409462,0 77.2870384500023,28.528783572,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">99</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">MOHAN ESTATE STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.2937974000023,28.519503065,0 77.2941328390023,28.519691581,0 77.2943078130023,28.519361353,0 77.2944239610023,28.51940808,0 77.2945999320023,28.519106911,0 77.2940984020023,28.51894326,0 77.2937974000023,28.519503065,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">100</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">VASANT VIHAR STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1612049690015,28.557701463,0 77.1611280060016,28.557728744,0 77.1611371560016,28.557765528,0 77.1613990170016,28.557726033,0 77.1615792190015,28.557743024,0 77.1616932600016,28.557778558,0 77.1618595920015,28.557857918,0 77.1619494510015,28.557903299,0 77.1621220760016,28.557892536,0 77.1622408820016,28.557881985,0 77.1623464720016,28.557868715,0 77.1624127520016,28.557863464,0 77.1624372970016,28.557849609,0 77.1624737160016,28.557825338,0 77.1625304260016,28.557814898,0 77.1626262470016,28.557810737,0 77.1626677150016,28.557815532,0 77.1627005290016,28.557815742,0 77.1627773870016,28.557782991,0 77.1626653550016,28.557551802,0 77.1626039630015,28.557439898,0 77.1625296830016,28.557472462,0 77.1623184560015,28.557499255,0 77.1622754100016,28.557499237,0 77.1622729980016,28.557514153,0 77.1616529440016,28.557573925,0 77.1615149340016,28.557633746,0 77.1613792550015,28.557662855,0 77.1612049690015,28.557701463,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">101</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">DWARKA STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.023453131001,28.615702359,0 77.023267199001,28.615712971,0 77.023361281001,28.6160669920001,0 77.023405640001,28.616280072,0 77.023454042001,28.616462877,0 77.023459430001,28.616641114,0 77.023466760001,28.616776626,0 77.023539650001,28.61677036,0 77.023551317001,28.616702575,0 77.024260526001,28.616665415,0 77.024241757001,28.616254111,0 77.024026913001,28.616263609,0 77.024023318001,28.616434677,0 77.023575687001,28.616435333,0 77.023565044001,28.6161518370001,0 77.023563971001,28.616062977,0 77.023489131001,28.616064977,0 77.023453131001,28.615702359,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">102</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">DWARKA STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.022688274001,28.616143119,0 77.023238331001,28.616015786,0 77.023105648001,28.615432972,0 77.022602295001,28.6155137310001,0 77.022688274001,28.616143119,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">103</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">DWARKA SEC-14 STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.025606486001,28.602785949,0 77.025362558001,28.602634302,0 77.025245755001,28.602753399,0 77.025464257001,28.602938139,0 77.025606486001,28.602785949,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">104</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">NAJAFGARH STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>76.9862543010009,28.613331513,0 76.9861271100009,28.61333515,0 76.9860380020009,28.613137177,0 76.9859314850009,28.6131447970001,0 76.9859504650009,28.613467143,0 76.9859412100009,28.6135135210001,0 76.9859231120009,28.613553933,0 76.9859004510009,28.613603195,0 76.9858589140009,28.613688488,0 76.9864507630009,28.613554036,0 76.9864404710009,28.613330872,0 76.9862543010009,28.613331513,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">105</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">DHANSA STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>76.9766511290009,28.611578178,0 76.9765698850009,28.611760684,0 76.9781329330009,28.612162033,0 76.9782515590009,28.611961152,0 76.9766511290009,28.611578178,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">106</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">BADARPUR BORDER STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.3024176890024,28.493671143,0 77.3026255530024,28.493719174,0 77.3028492740024,28.492763112,0 77.3029007260024,28.492628136,0 77.3022078870024,28.49243621,0 77.3020771880024,28.492937943,0 77.3025188360024,28.493050791,0 77.3025501710024,28.493105472,0 77.3024176890024,28.493671143,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">107</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">NHPC CHOWK STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.3076158860024,28.456681058,0 77.3076359480024,28.456399295,0 77.3074022610024,28.45638313,0 77.3073820940024,28.456671351,0 77.3076158860024,28.456681058,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">108</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">NHPC CHOWK STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.3074450070024,28.456714762,0 77.3074232270024,28.456956365,0 77.3075975590024,28.456974077,0 77.3076151500024,28.456720005,0 77.3074450070024,28.456714762,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">109</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">NHPC CHOWK STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.3068480540024,28.456511749,0 77.3065614420024,28.456509494,0 77.3065247960024,28.457073375,0 77.3068101040024,28.457076575,0 77.3068480540024,28.456511749,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">110</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">GOVIND PURI STATION</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.2641209790021,28.543882598,0 77.2640683290021,28.543813095,0 77.2639298700022,28.543788051,0 77.2636464450021,28.543712123,0 77.2635005590022,28.543836248,0 77.2633699890021,28.544030589,0 77.2636484680021,28.544802481,0 77.2638853660021,28.544739581,0 77.2638764880021,28.544642923,0 77.2637770320021,28.544347506,0 77.2637660580021,28.544178282,0 77.2638304020021,28.544085544,0 77.2639635230021,28.544029489,0 77.2640856710021,28.544031487,0 77.2641602810021,28.544032167,0 77.2641209790021,28.543882598,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">111</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">MEWALA MAHARAJAPUR STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.3074477260025,28.449299592,0 77.3074649560024,28.448984013,0 77.3072811430024,28.448982551,0 77.3072642560024,28.449285425,0 77.3074477260025,28.449299592,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">112</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">SECTOR-28 STATION</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.3091796870024,28.436498638,0 77.3091190360025,28.437137386,0 77.3094071130025,28.437162835,0 77.3094498080024,28.436519459,0 77.3091796870024,28.436498638,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">113</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">OLD FARIDABAD STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.3106245460024,28.408576709,0 77.3105409100024,28.409656091,0 77.3108067230024,28.409655021,0 77.3108849960025,28.408582859,0 77.3106245460024,28.408576709,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">114</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">NEELAM CHOWK AJRONDA STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.3113584990024,28.397528067,0 77.3105388500024,28.397512595,0 77.3105478700024,28.397866031,0 77.3109226850024,28.397852539,0 77.3115499190025,28.397866768,0 77.3115584280025,28.397806289,0 77.3113530360025,28.397798673,0 77.3113584990024,28.397528067,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">115</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">BATA CHOWK STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.3124743980025,28.3862606,0 77.3126868570025,28.386274992,0 77.3126979510025,28.386187127,0 77.3125697810024,28.386174629,0 77.3126092900025,28.385782271,0 77.3127439440024,28.385789851,0 77.3127873360024,28.3853978,0 77.3125601380024,28.385381229,0 77.3124743980025,28.3862606,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">116</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">ESCORTS MUJESAR STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.3140332580025,28.369871682,0 77.3140256970024,28.370099478,0 77.3143280350025,28.370116973,0 77.3143416370024,28.369884623,0 77.3140332580025,28.369871682,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">117</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">ESCORTS MUJESAR STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.3151453140025,28.36889604,0 77.3150030520025,28.368884636,0 77.3149712040025,28.369227345,0 77.3152542770025,28.369256616,0 77.3152978970025,28.368902295,0 77.3152450390025,28.368899609,0 77.3152057910025,28.369167369,0 77.3151376190025,28.369161271,0 77.3151384140025,28.369141519,0 77.3151197490025,28.369138893,0 77.3151453140025,28.36889604,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">118</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">RAJA NAHAR SINGH STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.3169882640024,28.339244135,0 77.3171421500025,28.339768184,0 77.3173051690025,28.339622861,0 77.3173242490025,28.339491662,0 77.3173712480025,28.339336078,0 77.3174240760025,28.339196354,0 77.3174711040025,28.339103648,0 77.3175480910025,28.338984631,0 77.3176047770025,28.3389338,0 77.3174261330025,28.338515462,0 77.3168304800025,28.33864683,0 77.3168494280025,28.338697977,0 77.3168962660025,28.338834126,0 77.3170368680025,28.338809,0 77.3171225700025,28.339125763,0 77.3171933680025,28.339126782,0 77.3172121560025,28.339198214,0 77.3169882640024,28.339244135,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">119</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">SARAI STATION</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.3049824170024,28.477814348,0 77.3050276600024,28.477458704,0 77.3047658200024,28.477418517,0 77.3046289480024,28.478786091,0 77.3049151980024,28.47872257,0 77.3049447330024,28.478479083,0 77.3047814930024,28.478511705,0 77.3048281160024,28.477830777,0 77.3049824170024,28.477814348,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">120</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">KASHMERE GATE STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.2270033830019,28.665877709,0 77.2269121000019,28.666525776,0 77.2271038140019,28.666554914,0 77.2272436850019,28.665918151,0 77.2270033830019,28.665877709,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">121</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">KASHMERE GATE STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.2261678950019,28.665768715,0 77.2250524980019,28.665574272,0 77.2248500600019,28.666284979,0 77.2259494040019,28.666435582,0 77.2261678950019,28.665768715,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">122</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">KASHMERE GATE STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.2263510280019,28.666647173,0 77.2259453430019,28.666757442,0 77.2259338370019,28.666999155,0 77.2261398880019,28.667197846,0 77.2262802570019,28.667258772,0 77.2264668110019,28.667260024,0 77.2266022120019,28.667280453,0 77.2266673730019,28.667637657,0 77.2272088570019,28.667267341,0 77.2273868600019,28.667047622,0 77.2273875760019,28.666915205,0 77.2273484280019,28.666798472,0 77.2270278150019,28.666693361,0 77.2266896010019,28.666625012,0 77.2263510280019,28.666647173,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">123</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">RK ASHRAM STATION</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.2080100750018,28.639028897,0 77.2084513730018,28.63877333,0 77.2084900960018,28.638826727,0 77.2085812940018,28.638772228,0 77.2083567510018,28.638480198,0 77.2082132640018,28.638561749,0 77.2081041050018,28.638409724,0 77.2079337110018,28.638519883,0 77.2079111000018,28.638582803,0 77.2078877620018,28.638672295,0 77.2078564550018,28.638786997,0 77.2077993170018,28.638969979,0 77.2077622290018,28.639063208,0 77.2077839720018,28.639171448,0 77.2078827790018,28.639301,0 77.2081152340018,28.639175133,0 77.2080100750018,28.639028897,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">124</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">MOOLCHAND STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.234130717002,28.563671405,0 77.233838177002,28.56380487,0 77.233837687002,28.563838889,0 77.2339275610019,28.563844106,0 77.2339981120019,28.563844884,0 77.2341330650019,28.563847409,0 77.234130717002,28.563671405,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">125</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">MOOLCHAND STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.234147150002,28.564455438,0 77.2339425890019,28.564543028,0 77.234190101002,28.564952905,0 77.234147150002,28.564455438,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">126</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">LAJPAT NAGAR STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.2369635670019,28.571685929,0 77.237143009002,28.57160749,0 77.236708447002,28.570847286,0 77.236628707002,28.570880871,0 77.236777199002,28.571147518,0 77.2366824290019,28.571192958,0 77.2369635670019,28.571685929,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">127</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">KARKARDUMA STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.3050125230024,28.647921609,0 77.3049228680024,28.647943125,0 77.3048499590025,28.647998056,0 77.3048824300025,28.648020479,0 77.3049516860024,28.64798932,0 77.3050649530024,28.64801705,0 77.3052654750024,28.648084449,0 77.3054462860024,28.648137053,0 77.3060233680024,28.648280576,0 77.3065595410024,28.64839853,0 77.3065707950025,28.648466117,0 77.3066138550025,28.64847033,0 77.3066159570024,28.648453854,0 77.3066176080025,28.648413497,0 77.3066029270024,28.648361691,0 77.3065450690024,28.648303908,0 77.3064829450025,28.64827872,0 77.3063517190025,28.648245309,0 77.3060265030024,28.648170779,0 77.3057412080024,28.648113077,0 77.3054724330024,28.648034428,0 77.3050125230024,28.647921609,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">128</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">KARKARDUMA STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.3052332270024,28.648472336,0 77.3058552030025,28.648615294,0 77.3059181960024,28.648441486,0 77.3053076980024,28.648302694,0 77.3052332270024,28.648472336,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">129</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">BOTANICAL GARDEN STATION APRKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.3350853910027,28.56361334,0 77.3345451430027,28.563124692,0 77.3339314450026,28.563905308,0 77.3340989600026,28.564056238,0 77.3345596380026,28.563615876,0 77.3351611210026,28.564068485,0 77.3354076050026,28.563885978,0 77.3353108460027,28.563771336,0 77.3352292050027,28.563731732,0 77.3350853910027,28.56361334,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">130</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">VAISHALI STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.3388247500027,28.649421046,0 77.3389165640027,28.649215905,0 77.3388409810027,28.649161298,0 77.3386542160027,28.649381201,0 77.3384910830027,28.649266521,0 77.3383375140027,28.64940485,0 77.3386736500026,28.649619766,0 77.3388247500027,28.649421046,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">131</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">VAISHALI STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.3406420170027,28.650156491,0 77.3404183270027,28.65045429,0 77.3405439010027,28.650502292,0 77.3407484300027,28.6502178,0 77.3406420170027,28.650156491,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">132</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">KUASHAMBI STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.3218311980025,28.645296229,0 77.3238276480026,28.645375377,0 77.3238357120026,28.645279633,0 77.3231175380026,28.645244063,0 77.3231165960025,28.645177256,0 77.3229617540026,28.645167168,0 77.3218426380026,28.645124143,0 77.3218311980025,28.645296229,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">133</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">KUASHAMBI STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.3256606720026,28.645370041,0 77.3251521550026,28.645334773,0 77.3251215260025,28.645438798,0 77.3256362480026,28.645471591,0 77.3256606720026,28.645370041,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">134</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">NOIDA CITY CENTER STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.3558727500028,28.57495087,0 77.3556628900028,28.574724928,0 77.3555507610028,28.57460067,0 77.3554466040028,28.57449986,0 77.3553589440028,28.574426492,0 77.3553318810028,28.574405635,0 77.3553038400028,28.574414877,0 77.3552832390028,28.574438679,0 77.3552892450028,28.5744805719999,0 77.3553002740028,28.574506482,0 77.3554155120028,28.574614612,0 77.3555196880028,28.574760504,0 77.3555675910028,28.574865495,0 77.3555740500028,28.574967268,0 77.3556009050028,28.575067476,0 77.3557700720028,28.575205387,0 77.3560389340028,28.575399434,0 77.3563158230028,28.575582371,0 77.3566692600028,28.5758279,0 77.3567793640028,28.575680549,0 77.3567315160028,28.575595468,0 77.3564521590028,28.575394856,0 77.3562565830028,28.575254485,0 77.3560153100028,28.575068431,0 77.3558727500028,28.57495087,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">135</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">NOIDA ELECTRONIC CITY STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.374956532003,28.626720121,0 77.3747945570029,28.626714819,0 77.374814810003,28.627304644,0 77.374771826003,28.627305365,0 77.3747784800029,28.627404447,0 77.374961121003,28.627407592,0 77.374949504003,28.627312263,0 77.375020431003,28.627309786,0 77.374956532003,28.626720121,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">136</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">RITHALA STATION</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1050097980013,28.721657773,0 77.1050256690013,28.722063651,0 77.1054949200013,28.722072804,0 77.1054298350013,28.721636047,0 77.1050097980013,28.721657773,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">137</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">RITHALA STATION</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1072096990013,28.720984108,0 77.1071982150013,28.720989204,0 77.1071605490013,28.721019302,0 77.1064391110013,28.721658223,0 77.1065244200013,28.721735443,0 77.1073634900013,28.721149112,0 77.1072096990013,28.720984108,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">138</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">ROHINI EAST STATION</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1265219420014,28.707431557,0 77.1263478780014,28.707523406,0 77.1264883540014,28.707673993,0 77.1261787830014,28.707868636,0 77.1261074190014,28.70778372,0 77.1255191310014,28.708168886,0 77.1256642470014,28.708350769,0 77.1267237700014,28.707647724,0 77.1265219420014,28.707431557,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">139</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">KOHAT ENCLAVE STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1411700210015,28.698350344,0 77.1412113350015,28.698553966,0 77.1419301790015,28.698420118,0 77.1418108970015,28.697854903,0 77.1415362990015,28.697933799,0 77.1415344420015,28.69816441,0 77.1413247410015,28.698206548,0 77.1413508950015,28.698312003,0 77.1411700210015,28.698350344,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">140</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">KOHAT ENCLAVE STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1415332920015,28.697244765,0 77.1417135280015,28.697130747,0 77.1416523000015,28.696969021,0 77.1417369010015,28.696860886,0 77.1416119770015,28.696704954,0 77.1412916100015,28.696852028,0 77.1415332920015,28.697244765,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">141</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">NETAJI SUBHASH PLACE STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.1514103040015,28.695042891,0 77.1505332660015,28.69470485,0 77.1503952080015,28.694882572,0 77.1512840160015,28.695271643,0 77.1514103040015,28.695042891,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">142</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">MANSAROVAR PARK STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.3025137460024,28.675508663,0 77.3028437040024,28.675524063,0 77.3028494420024,28.675326073,0 77.3025101350024,28.675342718,0 77.3025137460024,28.675508663,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">143</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">MANSAROVAR PARK STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.3024119620024,28.675324411,0 77.3020937740024,28.67532369,0 77.3021063490024,28.675483965,0 77.3024325670024,28.675491693,0 77.3024119620024,28.675324411,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#delhi_metro_parking">
+		<SimpleData name="FID">144</SimpleData>
+		<SimpleData name="MSPARK_ID"></SimpleData>
+		<SimpleData name="MSPARK_NM">JHILMIL STATION PARKING</SimpleData>
+		<SimpleData name="D_SOURCE">01-07-2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>77.3148630390025,28.675691322,0 77.3134182320025,28.675614106,0 77.3134153350025,28.675970161,0 77.3148811430025,28.676033276,0 77.3148630390025,28.675691322,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+</Folder>
+</Document></kml>
